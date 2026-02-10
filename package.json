@@ -1,0 +1,30 @@
+{
+  "name": "whatsapp-finance-bot",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp para gerenciar despesas e faturamentos de pequenos negócios",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "whatsapp",
+    "finance",
+    "bot",
+    "ai"
+  ],
+  "author": "Breno",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "openai": "^6.21.0",
+    "sqlite3": "^5.1.6",
+    "twilio": "^5.12.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
